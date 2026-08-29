@@ -510,6 +510,12 @@ width: 146px;
 height: 38px;
 border-radius: 8px;
 background-color: #FFFFFF;
+
+transition: 0.8s ease;
+}
+
+.btn_3:hover{
+background-color: #d2d1d1;
 }
 
 
@@ -521,6 +527,12 @@ font-style: SemiBold;
 font-size: 14px;
 vertical-align: middle;
 color: #2B6F3E;
+
+transition: 0.8s ease;
+}
+
+.lnk_4:hover{
+color: #15cf04;
 }
 
 footer{
