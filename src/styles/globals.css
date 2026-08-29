@@ -7,7 +7,6 @@
 .container{
   width: 1180px;
   margin-inline:auto;
-  background-color: aqua;
 }
 
 
@@ -706,14 +705,6 @@ header {
 }
 
 
-dialog {
-    z-index: 90;
-    width: 475px;
-    height: 500px;
-    position: absolute;
-    top: 0;
-    left: 0;
-}
 
 .close{
   display: flex;
@@ -763,5 +754,15 @@ dialog {
 
 .txt_11 {
     font-size: 20px;
+}
+
+
+dialog {
+    z-index: 900;
+    width: 530px;
+    height: 500px;
+    position: relative;
+    top: 0px;
+    left: 14px;
 }
 }
